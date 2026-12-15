@@ -2,20 +2,17 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
+import Image from "next/image";
 import Link from "next/link";
-import { Search, Building2 } from "lucide-react";
+import { Search } from "lucide-react";
 import Card from "@/components/ui/Card";
 import Badge from "@/components/ui/Badge";
-import { members } from "@/data/members";
+import { logoSrc, searchMembers } from "@/data/members";
 
 export default function UyelikPage() {
   const [search, setSearch] = useState("");
 
-  const filteredMembers = members.filter(
-    (member) =>
-      member.name.toLowerCase().includes(search.toLowerCase()) ||
-      member.sector.toLowerCase().includes(search.toLowerCase())
-  );
+  const filteredMembers = searchMembers(search);
 
   return (
     <>
@@ -43,21 +40,27 @@ export default function UyelikPage() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.3, delay: index * 0.03 }}
               >
-                <Card className="p-5">
-                  <div className="flex items-start gap-3">
-                    <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
-                      <Building2 className="w-5 h-5 text-primary" />
-                    </div>
-                    <div>
-                      <h3 className="font-semibold text-text-primary text-sm">{member.name}</h3>
-                      <Badge variant="outline" className="mt-1.5">
-                        {member.sector}
-                      </Badge>
-                    </div>
+                <Card className="h-full p-4">
+                  <div className="flex h-28 items-center justify-center rounded-xl bg-white p-2">
+                    <Image
+                      src={logoSrc(member.logo)}
+                      alt=""
+                      width={320}
+                      height={160}
+                      className="h-full w-auto object-contain"
+                      unoptimized
+                    />
                   </div>
+                  <h3 className="mt-4 text-sm font-semibold text-text-primary">{member.name}</h3>
+                  <Badge variant="outline" className="mt-2">
+                    {member.sector}
+                  </Badge>
                 </Card>
               </motion.div>
             ))}
+            {filteredMembers.length === 0 && (
+              <p className="col-span-full text-center text-sm text-text-muted">Aramanızla eşleşen üye bulunamadı.</p>
+            )}
           </div>
 
           <div className="mx-auto mt-12 max-w-4xl rounded-xl border border-border bg-surface-elevated/20 px-6 py-4 text-center">

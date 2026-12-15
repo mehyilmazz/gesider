@@ -2,51 +2,59 @@ export interface Member {
   id: string;
   name: string;
   sector: string;
+  /** public/gesider-sirket-logo/normalized/ altindaki dosya adi (uzantisiz) */
+  logo: string;
 }
 
+// Tek uye listesi: Uyelerimiz sayfasi ve ana sayfadaki logo akisi buradan beslenir.
+// Yeni uye: logoyu public/gesider-sirket-logo/ altina koy, `npm run logos:normalize`
+// calistir, buraya satir ekle, `npm test` ile kontrol et.
 export const members: Member[] = [
-  { id: "1", name: "Pronet Güvenlik", sector: "Alarm & İzleme" },
-  { id: "2", name: "Securitas Teknoloji", sector: "Entegre Güvenlik" },
-  { id: "3", name: "EDS Elektronik", sector: "Elektronik Güvenlik" },
-  { id: "4", name: "TAV Bilişim", sector: "Havalimanı Güvenliği" },
-  { id: "5", name: "Topcu Teknoloji", sector: "Güvenlik Teknolojileri" },
-  { id: "6", name: "Senkron Güvenlik", sector: "Elektronik Güvenlik" },
-  { id: "7", name: "CSU Elit Elektronik", sector: "Elektronik Sistemler" },
-  { id: "8", name: "Sensormatik", sector: "Sensör Teknolojileri" },
-  { id: "9", name: "MAK Bilişim", sector: "Bilişim & Güvenlik" },
-  { id: "10", name: "Odeonist Elektronik", sector: "Elektronik Güvenlik" },
-  { id: "11", name: "MGS A.Ş.", sector: "Güvenlik Sistemleri" },
-  { id: "12", name: "Mebum Elektronik", sector: "Elektronik Güvenlik" },
-  { id: "13", name: "EEC Entegre Bina", sector: "Bina Otomasyon" },
-  { id: "14", name: "BTS Bina Teknolojik", sector: "Bina Güvenliği" },
-  { id: "15", name: "Evre Group", sector: "Güvenlik Çözümleri" },
-  { id: "16", name: "Bilgi Elektronik", sector: "Telekomünikasyon" },
-  { id: "17", name: "Koyuncu Elektronik", sector: "Elektronik Güvenlik" },
-  { id: "18", name: "RMS Elektronik", sector: "Elektronik Sistemler" },
-  { id: "19", name: "Teta Tek Elektronik", sector: "Elektronik" },
-  { id: "20", name: "Asrabak Elektronik", sector: "Kablolama" },
-  { id: "21", name: "Arte Teknoloji", sector: "Güvenlik Çözümleri" },
-  { id: "22", name: "Biges Güvenlik", sector: "Elektronik Güvenlik" },
-  { id: "23", name: "Bilmak Güvenlik", sector: "Güvenlik Sistemleri" },
-  { id: "24", name: "Denge Elektronik", sector: "Elektronik Güvenlik" },
-  { id: "25", name: "Desi Alarm", sector: "Alarm Sistemleri" },
-  { id: "26", name: "Elektro Elektronik", sector: "Elektronik Güvenlik" },
-  { id: "27", name: "Etken Güvenlik", sector: "Güvenlik Çözümleri" },
-  { id: "28", name: "Frenklin", sector: "Güvenlik Sistemleri" },
-  { id: "29", name: "G4S Güvenlik", sector: "Entegre Güvenlik" },
-  { id: "30", name: "Han Elektronik", sector: "Elektronik Sistemler" },
-  { id: "31", name: "ITS Güvenlik", sector: "Güvenlik Teknolojileri" },
-  { id: "32", name: "KS Elektronik", sector: "Elektronik Güvenlik" },
-  { id: "33", name: "Mavili Elektronik", sector: "Yangın ve Güvenlik" },
-  { id: "34", name: "Nemesis Güvenlik", sector: "Güvenlik Çözümleri" },
-  { id: "35", name: "NFS Teknoloji", sector: "Teknoloji Çözümleri" },
-  { id: "36", name: "Okisan Güvenlik", sector: "Elektronik Güvenlik" },
-  { id: "37", name: "Safepoint", sector: "Alarm & İzleme" },
-  { id: "38", name: "Sensor Teknoloji", sector: "Sensör Sistemleri" },
-  { id: "39", name: "Teknik Güvenlik", sector: "Güvenlik Çözümleri" },
-  { id: "40", name: "Telekomm", sector: "Telekomünikasyon" },
-  { id: "41", name: "Tepe Güvenlik", sector: "Entegre Güvenlik" },
-  { id: "42", name: "Tesan", sector: "Bilişim & İletişim" },
-  { id: "43", name: "Videofon", sector: "Elektronik Güvenlik" },
-  { id: "44", name: "TAM Güvenlik", sector: "Güvenlik Teknolojileri" },
+  { id: "1", name: "Pronet Güvenlik Hizmetleri A.Ş.", sector: "Alarm & İzleme", logo: "pronet" },
+  { id: "2", name: "Securitas Teknoloji Hizmetleri Tic. A.Ş.", sector: "Entegre Güvenlik", logo: "securitas" },
+  { id: "3", name: "Securitas Alarm İzleme ve Güvenlik Sistemleri A.Ş.", sector: "Alarm & İzleme", logo: "securitas" },
+  { id: "4", name: "EDS Elektronik Destek San. Tic. Ltd. Şti.", sector: "Elektronik Güvenlik", logo: "eds" },
+  { id: "5", name: "Topcu Güvenlik Otomasyon Bilişim Teknolojileri San. Tic. Ltd. Şti.", sector: "Güvenlik Teknolojileri", logo: "topcu" },
+  { id: "6", name: "Tepe Savunma ve Güvenlik Sistemleri San. A.Ş.", sector: "Entegre Güvenlik", logo: "tepe" },
+  { id: "7", name: "G4S Güvenlik Hizmetleri A.Ş.", sector: "Entegre Güvenlik", logo: "g4s" },
+  { id: "8", name: "TAV Özel Güvenlik Hizmetleri A.Ş.", sector: "Havalimanı Güvenliği", logo: "tav" },
+  { id: "9", name: "Tesan İletişim A.Ş.", sector: "Bilişim & İletişim", logo: "tesan" },
+  { id: "10", name: "Simge Taahhüt Elektronik San. Ltd. Şti.", sector: "Elektronik Güvenlik", logo: "simge" },
+  { id: "11", name: "Biges Güvenli Hayat Teknolojileri Elektronik A.Ş.", sector: "Elektronik Güvenlik", logo: "biges" },
+  { id: "12", name: "Senkron Siber Güvenlik İletişim Sistemleri A.Ş.", sector: "Elektronik Güvenlik", logo: "senkron" },
+  { id: "13", name: "Okisan Güvenlik Teknolojileri San. ve Tic. A.Ş.", sector: "Elektronik Güvenlik", logo: "okisan" },
+  { id: "14", name: "Safepoint Güvenlik Sistemleri A.Ş.", sector: "Alarm & İzleme", logo: "safepoint" },
+  { id: "15", name: "MGS Merkezi Güvenlik Sistemleri San. ve Tic. A.Ş.", sector: "Güvenlik Sistemleri", logo: "mgs" },
+  { id: "16", name: "Teknim Elektronik San. Tic. A.Ş.", sector: "Yangın ve Güvenlik", logo: "teknim" },
+  { id: "17", name: "EEC Entegre Bina Kontrol Sistemleri San. Tic. A.Ş.", sector: "Bina Otomasyon", logo: "eec" },
+  { id: "18", name: "Mavili Elektronik Tic. San. A.Ş.", sector: "Yangın ve Güvenlik", logo: "mavili" },
+  { id: "19", name: "Desi Alarm Güvenlik Sistemleri San. Tic. A.Ş.", sector: "Alarm Sistemleri", logo: "desi" },
+  { id: "20", name: "Franklin Ticaret", sector: "Güvenlik Sistemleri", logo: "franklin" },
+  { id: "21", name: "Telekom Elektronik San. ve Tic. A.Ş.", sector: "Telekomünikasyon", logo: "telekom" },
+  { id: "22", name: "NFS Teknoloji ve Otomasyon Sistemleri San. Tic. Ltd. Şti.", sector: "Teknoloji Çözümleri", logo: "nfs" },
+  { id: "23", name: "Etken Güvenlik", sector: "Güvenlik Çözümleri", logo: "etken" },
+  { id: "24", name: "MAK Bilişim Güvenlik", sector: "Bilişim & Güvenlik", logo: "mak" },
+  { id: "25", name: "Teknik Yayıncılık", sector: "Sektörel Yayıncılık", logo: "teknik" },
+  { id: "26", name: "ITS Elektronik", sector: "Güvenlik Teknolojileri", logo: "its" },
+  { id: "27", name: "Koyuncu Elektronik Bilgi İşlem Sistemleri Dış Tic. A.Ş.", sector: "Elektronik Güvenlik", logo: "koyuncu" },
 ];
+
+/** Logo akisi icin: ayni logoyu kullanan uyeler tek kez gorunur. */
+export const memberLogos: string[] = [...new Set(members.map((member) => member.logo))];
+
+export const logoSrc = (logo: string): string => `/gesider-sirket-logo/normalized/${logo}.webp`;
+
+/** Aramada I/İ/ı/i ve aksan farklarini yok sayar ("guvenlik" -> "Güvenlik"). */
+const foldTr = (text: string): string =>
+  text
+    .toLocaleLowerCase("tr")
+    .replaceAll("ı", "i")
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "");
+
+export function searchMembers(query: string): Member[] {
+  const needle = foldTr(query.trim());
+  return members.filter(
+    (member) => foldTr(member.name).includes(needle) || foldTr(member.sector).includes(needle)
+  );
+}
