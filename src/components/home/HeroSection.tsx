@@ -12,7 +12,7 @@ export default function HeroSection() {
       <div className="absolute top-1/4 -left-32 w-96 h-96 bg-primary/10 rounded-full blur-[128px]" />
       <div className="absolute bottom-1/4 -right-32 w-96 h-96 bg-accent/10 rounded-full blur-[128px]" />
 
-      <div className="container-custom relative z-10 pt-14 lg:pt-16">
+      <div className="container-custom relative z-10 w-full min-w-0 pt-20 lg:pt-16">
         <div className="max-w-4xl">
           <motion.div
             initial={{ opacity: 0, y: 30 }}

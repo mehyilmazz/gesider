@@ -19,7 +19,7 @@ Sitedeki eski üye listesini derneğin ilettiği güncel Excel listesiyle deği�
 - Logolar firmaların kendi sitelerinden; bulunamazsa mevcut logo kalır.
 
 ## Kapsam dışı
-- "66+ üye" ifadeleri (kullanıcı ayrıca istemedikçe).
+- (Güncelleme: "66+ üye" ifadeleri kullanıcı isteğiyle listedeki gerçek sayıya bağlandı.)
 - Sayfa düzeninin ve kayan alan animasyonunun yeniden tasarımı.
 
 ## Yaklaşımlar

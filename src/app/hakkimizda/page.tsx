@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { Building2, Calendar, TrendingUp, Compass, Globe, ShieldCheck } from "lucide-react";
 import Tabs from "@/components/ui/Tabs";
 import Card from "@/components/ui/Card";
+import { siteConfig } from "@/data/site";
 import { currentBoard, boardHistory } from "@/data/board";
 
 const timeline = [
@@ -48,7 +49,7 @@ const timeline = [
       year: "2025",
       title: "Güçlü Gelecek",
       description:
-        "66+ üye ile sektörün güçlü sesi olarak faaliyetlerine devam ediyor.",
+        `${siteConfig.memberCount} üye ile sektörün güçlü sesi olarak faaliyetlerine devam ediyor.`,
     },
   ];
 

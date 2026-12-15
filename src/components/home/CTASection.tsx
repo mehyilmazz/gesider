@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
+import { siteConfig } from "@/data/site";
 
 export default function CTASection() {
   return (
@@ -23,7 +24,7 @@ export default function CTASection() {
             </h2>
             <p className="text-lg text-white/80 max-w-2xl mx-auto mb-8">
               GESİDER&apos;e üye olarak güvenlik endüstrisinin geleceğini
-              birlikte şekillendirin. 66+ üyemizle güçlerimizi birleştiriyoruz.
+              birlikte şekillendirin. {siteConfig.memberCount} üyemizle güçlerimizi birleştiriyoruz.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
               <Link
