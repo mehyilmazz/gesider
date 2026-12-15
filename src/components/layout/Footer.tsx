@@ -15,7 +15,7 @@ export default function Footer() {
               <div className="rounded-xl bg-white/95 px-3 py-2 ring-1 ring-white/40 shadow-sm">
                 <Image
                   src="/gesider-logo.png"
-                  alt="GESIDER"
+                  alt="GESİDER"
                   width={338}
                   height={82}
                   className="h-9 w-auto"
@@ -104,7 +104,7 @@ export default function Footer() {
 
         <div className="mt-12 pt-8 border-t border-border flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-sm text-text-muted">
-            {`\u00a9 1996-${currentYear} GESIDER - T\u00fcm haklar\u0131 sakl\u0131d\u0131r.`}
+            {`\u00a9 1996-${currentYear} GESİDER - T\u00fcm haklar\u0131 sakl\u0131d\u0131r.`}
           </p>
           <p className="text-xs text-text-muted">
             {"G\u00fcvenlik End\u00fcstrisi Sanayicileri ve \u0130\u015fadamlar\u0131 Derne\u011fi"}

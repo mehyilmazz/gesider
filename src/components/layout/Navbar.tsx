@@ -40,7 +40,7 @@ export default function Navbar() {
             <div className="rounded-xl bg-white/95 px-2.5 py-1.5 ring-1 ring-white/40 shadow-sm transition-all duration-300 group-hover:ring-primary/40">
               <Image
                 src="/gesider-logo.png"
-                alt="GESIDER"
+                alt="GESİDER"
                 width={338}
                 height={82}
                 priority
